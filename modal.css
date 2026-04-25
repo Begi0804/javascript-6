@@ -1,0 +1,66 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+nav{
+	background-color: rgb(41, 233, 233);
+	padding: 15px 30px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+nav>button{
+	padding: 7px 20px;
+	background-color: rgba(128, 128, 128, 0);
+	border-radius: 10px;
+}
+.modal_container{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: black;
+	opacity: 0.6;
+	width: 100%;
+	height: 100vh;
+	position: fixed;
+	top: 0;
+
+}
+.modal{
+	background-color: white;
+	padding: 20px;
+	border-radius: 15px;
+}
+.modal_a{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+}
+.myform{
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 7px;
+	border-radius: 5px;
+}
+.myform>input{
+	padding: 7px;
+	border-radius: 5px;
+}
+.myform>button{
+	padding: 7px 20px;
+	border: 2px solid black;
+	border-radius: 10px;
+	cursor: pointer;
+	border: none;
+	background-color: rgba(109, 109, 109, 0.616);
+}
+.hide{
+	display: none;
+}
+.bos{
+	background-color: rgb(1, 155, 1);
+}
